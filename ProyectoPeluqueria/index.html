@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA Salón & Estilo | Peluquería y Barbería en Apartadó, Antioquia</title>
+  <meta name="description" content="AURA Salón & Estilo en Apartadó, Antioquia. Cortes modernos para hombre y mujer, diseño de barba, balayage, coloración y alisados de keratina. Reserva tu cita online en pesos colombianos (COP).">
+  <meta name="keywords" content="peluquería en Apartadó, salón de belleza en Apartadó, barbería en Apartadó, corte de cabello en Apartadó, balayage Apartadó, keratina Apartadó, coloración y tratamientos capilares en Antioquia, Urabá">
+  <meta name="author" content="AURA Salón & Estilo">
+  
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AURA Salón & Estilo | Peluquería y Barbería en Apartadó">
+  <meta property="og:description" content="Tu estilo merece ser una obra de arte. La mejor experiencia de belleza, corte y color en Apartadó, Antioquia.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:locale" content="es_CO">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              300: '#f5e7b2',
+              400: '#e6c35c',
+              500: '#d4af37',
+              600: '#aa8c2c',
+              700: '#8c6d1d'
+            },
+            dark: {
+              bg: '#0b0b0f',
+              surface: '#121218',
+              card: '#181822',
+              border: '#2a2a3a'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Outfit"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-[#0b0b0f] text-gray-200 antialiased selection:bg-[#d4af37] selection:text-black">
+
+  <!-- TOP BAR: UBICACIÓN Y HORARIOS COLOMBIA -->
+  <div class="bg-black/95 border-b border-[#d4af37]/25 py-2.5 px-4 text-center text-xs tracking-wider text-gray-300 flex flex-wrap items-center justify-center gap-3.5">
+    <span class="inline-flex items-center gap-2 text-[#f5e7b2] font-semibold">
+      <span class="w-2 h-2 rounded-full bg-[#d4af37] animate-ping"></span>
+      📍 Apartadó, Antioquia: Carrera 101 #98-45, Barrio Centro
+    </span>
+    <span class="hidden md:inline text-gray-500">•</span>
+    <span class="hidden md:inline text-gray-300 font-medium">Lun - Vie: 9:00 a. m. – 7:00 p. m. | Sáb: 8:00 a. m. – 6:00 p. m. | Dom: 10:00 a. m. – 3:00 p. m.</span>
+    <span class="text-gray-500 hidden sm:inline">•</span>
+    <a href="#reservas" class="text-[#d4af37] hover:underline font-bold">Reservar Cita Online →</a>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header id="main-navbar" class="sticky top-0 z-50 transition-all duration-300 glass-nav py-4 px-4 sm:px-8 lg:px-12">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      
+      <!-- LOGO -->
+      <a href="#inicio" class="flex items-center gap-3.5 group">
+        <div class="w-11 h-11 rounded-2xl bg-gold-gradient flex items-center justify-center text-black font-extrabold text-xl shadow-lg shadow-[#d4af37]/25 group-hover:rotate-6 transition-transform">
+          ✦
+        </div>
+        <div>
+          <span class="font-serif text-2xl sm:text-3xl font-black tracking-wider text-white block leading-tight group-hover:text-[#f5e7b2] transition-colors">AURA</span>
+          <span class="text-[10px] tracking-[0.3em] uppercase text-[#d4af37] font-bold block">Salón & Estilo</span>
+        </div>
+      </a>
+
+      <!-- DESKTOP NAV LINKS -->
+      <nav class="hidden xl:flex items-center gap-7 text-sm font-medium">
+        <a href="#inicio" class="text-gray-300 hover:text-[#d4af37] transition-colors">Inicio</a>
+        <a href="#servicios" class="text-gray-300 hover:text-[#d4af37] transition-colors">Servicios</a>
+        <a href="#galeria" class="text-gray-300 hover:text-[#d4af37] transition-colors">Galería</a>
+        <a href="#antes-despues" class="text-[#f5e7b2] hover:text-[#d4af37] transition-colors flex items-center gap-1.5 font-semibold">
+          <span>Antes y Después</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-[#d4af37] animate-pulse"></span>
+        </a>
+        <a href="#equipo" class="text-gray-300 hover:text-[#d4af37] transition-colors">Nuestro Equipo</a>
+        <a href="#nosotros" class="text-gray-300 hover:text-[#d4af37] transition-colors">Nosotros</a>
+        <a href="#reservas" class="text-gray-300 hover:text-[#d4af37] transition-colors">Reservas</a>
+        <a href="#contacto" class="text-gray-300 hover:text-[#d4af37] transition-colors">Contacto</a>
+      </nav>
+
+      <!-- RIGHT ACTIONS -->
+      <div class="hidden sm:flex items-center gap-3.5">
+        <button type="button" class="btn-open-my-bookings text-xs font-semibold text-gray-200 hover:text-[#d4af37] px-4 py-2.5 rounded-xl border border-white/10 hover:border-[#d4af37]/45 bg-white/5 transition-all flex items-center gap-2">
+          <span>📅</span> Mis Citas
+        </button>
+        <a href="#reservas" class="btn-gold py-2.5 px-6 rounded-xl text-xs uppercase tracking-wider font-bold shadow-lg">
+          Reservar Cita
+        </a>
+      </div>
+
+      <!-- MOBILE HAMBURGER BUTTON -->
+      <button id="mobile-menu-btn" type="button" class="xl:hidden p-3 rounded-xl bg-white/5 border border-white/10 text-white hover:text-[#d4af37] transition-colors" aria-label="Abrir menú">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-y-0 right-0 z-50 w-80 bg-[#121218] border-l border-[#d4af37]/25 shadow-2xl p-7 transform translate-x-full transition-transform duration-300 ease-in-out xl:hidden flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-white/10">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gold-gradient flex items-center justify-center text-black font-bold">✦</div>
+          <div>
+            <span class="font-serif text-xl font-bold text-white block">AURA</span>
+            <span class="text-[9px] tracking-widest uppercase text-[#d4af37] font-semibold">Salón & Estilo</span>
+          </div>
+        </div>
+        <button id="mobile-drawer-close" class="p-2.5 rounded-xl text-gray-400 hover:text-white bg-white/5">✕</button>
+      </div>
+
+      <nav class="mt-6 flex flex-col gap-4 text-base font-medium">
+        <a href="#inicio" class="mobile-nav-link text-gray-300 hover:text-[#d4af37] py-2 border-b border-white/5">Inicio</a>
+        <a href="#servicios" class="mobile-nav-link text-gray-300 hover:text-[#d4af37] py-2 border-b border-white/5">Servicios & Precios</a>
+        <a href="#galeria" class="mobile-nav-link text-gray-300 hover:text-[#d4af37] py-2 border-b border-white/5">Galería</a>
+        <a href="#antes-despues" class="mobile-nav-link text-[#f5e7b2] hover:text-[#d4af37] py-2 border-b border-white/5 flex items-center justify-between font-semibold">
+          <span>Antes y Después</span>
+          <span class="text-xs text-[#d4af37] bg-[#d4af37]/10 px-2 py-0.5 rounded-full">✨ Real</span>
+        </a>
+        <a href="#equipo" class="mobile-nav-link text-gray-300 hover:text-[#d4af37] py-2 border-b border-white/5">Nuestro Equipo</a>
+        <a href="#nosotros" class="mobile-nav-link text-gray-300 hover:text-[#d4af37] py-2 border-b border-white/5">Nosotros</a>
+        <a href="#reservas" class="mobile-nav-link text-gray-300 hover:text-[#d4af37] py-2 border-b border-white/5">Reservas Online</a>
+        <a href="#contacto" class="mobile-nav-link text-gray-300 hover:text-[#d4af37] py-2 border-b border-white/5">Contacto & Ubicación</a>
+      </nav>
+    </div>
+
+    <div class="space-y-3.5 pt-6 border-t border-white/10">
+      <button type="button" class="btn-open-my-bookings w-full py-3.5 rounded-xl border border-white/10 text-xs font-bold text-gray-200 bg-white/5">
+        📅 Ver Mis Reservas
+      </button>
+      <a href="#reservas" class="mobile-nav-link btn-gold w-full py-3.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider block shadow-xl">
+        Reservar Cita Ahora
+      </a>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 1. HERO PRINCIPAL -->
+    <section id="inicio" class="relative min-h-[92vh] flex items-center justify-center overflow-hidden py-24 px-4 sm:px-8 lg:px-12">
+      <!-- Background Image with Dark Gradient -->
+      <div class="absolute inset-0 z-0">
+        <img 
+          src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1920&q=85" 
+          alt="AURA Salón & Estilo Apartadó" 
+          class="w-full h-full object-cover object-center scale-105 filter brightness-40"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0f] via-[#0b0b0f]/80 to-black/65"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.12)_0%,transparent_70%)]"></div>
+      </div>
+
+      <div class="relative z-10 max-w-5xl mx-auto text-center">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#181822]/90 border border-[#d4af37]/45 text-[#f5e7b2] text-xs uppercase tracking-widest font-bold mb-7 backdrop-blur-md shadow-lg">
+          <span class="text-[#d4af37]">✦</span> APARTADÓ, ANTIOQUIA — PELUQUERÍA & BARBERÍA DE ALTO NIVEL
+        </div>
+
+        <!-- Name & Subtitle -->
+        <div class="mb-4">
+          <h2 class="font-serif text-3xl sm:text-4xl text-gray-300 font-normal tracking-wide">AURA</h2>
+          <span class="text-xs sm:text-sm uppercase tracking-[0.35em] text-[#d4af37] font-bold">Salón & Estilo</span>
+        </div>
+
+        <!-- Main Title / Slogan -->
+        <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-bold text-white leading-tight tracking-tight mb-7">
+          Tu estilo merece ser<br />
+          <span class="text-gold-gradient italic">una obra de arte.</span>
+        </h1>
+
+        <!-- Secondary Text -->
+        <p class="text-gray-300 text-base sm:text-xl max-w-2xl mx-auto mb-11 leading-relaxed font-light">
+          En <strong>AURA</strong> transformamos cada detalle en una experiencia de belleza, estilo y confianza.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#reservas" class="btn-gold w-full sm:w-auto py-4 px-10 rounded-2xl text-sm font-bold uppercase tracking-wider shadow-2xl flex items-center justify-center gap-3">
+            <span>Reservar cita</span>
+            <span class="text-lg">→</span>
+          </a>
+          <a href="#servicios" class="btn-outline-gold w-full sm:w-auto py-4 px-9 rounded-2xl text-sm font-bold uppercase tracking-wider bg-black/40 backdrop-blur-sm flex items-center justify-center gap-2">
+            <span>Explorar servicios</span>
+          </a>
+        </div>
+
+        <!-- Trust Stats Bar in Colombia -->
+        <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-5 sm:gap-6 pt-12 border-t border-white/10 max-w-4xl mx-auto text-left">
+          <div class="p-5 rounded-3xl bg-white/[0.04] border border-white/10 backdrop-blur-md">
+            <div class="text-2xl sm:text-3xl font-extrabold text-gold-gradient">+8.500</div>
+            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1.5 font-medium">Clientes en Urabá</div>
+          </div>
+          <div class="p-5 rounded-3xl bg-white/[0.04] border border-white/10 backdrop-blur-md">
+            <div class="text-2xl sm:text-3xl font-extrabold text-gold-gradient">4.98 ★</div>
+            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1.5 font-medium">Satisfacción Real</div>
+          </div>
+          <div class="p-5 rounded-3xl bg-white/[0.04] border border-white/10 backdrop-blur-md">
+            <div class="text-2xl sm:text-3xl font-extrabold text-gold-gradient">100%</div>
+            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1.5 font-medium">Pesos (COP)</div>
+          </div>
+          <div class="p-5 rounded-3xl bg-white/[0.04] border border-white/10 backdrop-blur-md">
+            <div class="text-2xl sm:text-3xl font-extrabold text-gold-gradient">7 Días</div>
+            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1.5 font-medium">Atención Semanal</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 2. SERVICIOS Y PRECIOS (PESOS COLOMBIANOS) -->
+    <section id="servicios" class="py-28 px-4 sm:px-8 lg:px-12 bg-[#121218]/50 border-y border-white/5">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#d4af37] block mb-3.5">LISTA DE PRECIOS OFICIAL (COP)</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4">
+            Servicios & <span class="text-gold-gradient">Tarifas Transparentes</span>
+          </h2>
+          <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+            Todos nuestros precios están en <strong>pesos colombianos (COP)</strong>, sin sorpresas ni costos ocultos.
+          </p>
+        </div>
+
+        <!-- Search Bar and Category Filters -->
+        <div class="flex flex-col md:flex-row items-center justify-between gap-5 mb-12">
+          <!-- Category Tabs -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button type="button" class="service-cat-filter-btn active bg-gold-gradient text-black py-2.5 px-5 rounded-xl text-xs font-bold transition-all shadow-md" data-category="all">
+              Todos
+            </button>
+            <button type="button" class="service-cat-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-category="hombre">
+              Hombre / Barbería
+            </button>
+            <button type="button" class="service-cat-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-category="mujer">
+              Mujer / Peluquería
+            </button>
+            <button type="button" class="service-cat-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-category="color">
+              Coloración & Balayage
+            </button>
+            <button type="button" class="service-cat-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-category="tratamientos">
+              Tratamientos & Alisados
+            </button>
+          </div>
+
+          <!-- Live Search Input -->
+          <div class="relative w-full md:w-72">
+            <input 
+              type="text" 
+              id="services-search-input" 
+              placeholder="Buscar servicio (ej: Fade, Balayage)..." 
+              class="w-full bg-[#181822] border border-white/15 rounded-xl py-3 pl-11 pr-4 text-xs sm:text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37] shadow-inner"
+            />
+            <span class="absolute left-4 top-3.5 text-gray-500 text-xs">🔍</span>
+          </div>
+        </div>
+
+        <!-- Grid of Services -->
+        <div id="all-services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Rendered dynamically by AuraApp.renderAllServices -->
+        </div>
+
+        <!-- Price notice -->
+        <div class="mt-12 p-6 rounded-3xl bg-white/[0.03] border border-white/10 text-center text-xs sm:text-sm text-gray-300 max-w-2xl mx-auto leading-relaxed shadow-lg">
+          💡 <strong>Nota sobre tarifas:</strong> Los servicios indicados con <em>“Precio desde…”</em> (como Balayage o Alisados) pueden variar según el volumen, largo del cabello y cantidad de producto especializado requerido.
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 3. SECCIÓN ANTES Y DESPUÉS (EXACTAMENTE LA MISMA PERSONA) -->
+    <section id="antes-despues" class="py-28 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto relative">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/45 text-[#f5e7b2] text-xs uppercase tracking-widest font-bold mb-4 shadow-md">
+          ✨ RESULTADOS REALES & GARANTIZADOS
+        </div>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4">
+          Transformaciones <span class="text-gold-gradient">Antes y Después</span>
+        </h2>
+        <p class="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+          Compara el cambio real de nuestros clientes. Cada comparación muestra a la <strong>misma persona</strong> antes del servicio y el resultado final obtenido por nuestros estilistas.
+        </p>
+        <p class="text-xs sm:text-sm text-[#d4af37] font-semibold mt-3">
+          ↔️ Desliza el botón central horizontalmente para descubrir la transformación.
+        </p>
+      </div>
+
+      <!-- Transformations Container -->
+      <div id="transformations-container" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Rendered dynamically by AuraGallery.renderTransformations with local paired images -->
+      </div>
+
+      <div class="mt-14 text-center">
+        <a href="#reservas" class="btn-gold inline-flex items-center gap-2.5 py-4 px-10 rounded-2xl text-xs sm:text-sm font-bold uppercase tracking-wider shadow-2xl">
+          <span>Quiero mi transformación</span>
+          <span class="text-lg">→</span>
+        </a>
+      </div>
+    </section>
+
+
+    <!-- 4. GALERÍA -->
+    <section id="galeria" class="py-28 px-4 sm:px-8 lg:px-12 bg-[#121218]/40 border-t border-white/5">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#d4af37] block mb-3.5">PORTFOLIO DE ESTILOS</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4">
+            Galería de Trabajos en <span class="text-gold-gradient">Apartadó</span>
+          </h2>
+          <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+            Fotografías en alta calidad de cortes, colorimetría y peinados realizados en nuestro salón.
+          </p>
+        </div>
+
+        <!-- Gallery Category Filters -->
+        <div class="flex flex-wrap justify-center items-center gap-2.5 mb-12">
+          <button type="button" class="gallery-filter-btn active bg-gold-gradient text-black py-2.5 px-5 rounded-xl text-xs font-bold transition-all shadow-md" data-filter="all">
+            Todos
+          </button>
+          <button type="button" class="gallery-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-filter="cortes_hombre">
+            Cortes Masculinos
+          </button>
+          <button type="button" class="gallery-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-filter="cortes_mujer">
+            Cortes Femeninos
+          </button>
+          <button type="button" class="gallery-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-filter="coloracion">
+            Coloración
+          </button>
+          <button type="button" class="gallery-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-filter="barberia">
+            Barbería
+          </button>
+          <button type="button" class="gallery-filter-btn bg-white/5 hover:bg-white/10 text-gray-300 py-2.5 px-5 rounded-xl text-xs font-bold transition-all border border-white/10" data-filter="tratamientos">
+            Tratamientos
+          </button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="gallery-grid-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+          <!-- Rendered dynamically by AuraGallery.renderGalleryGrid -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 5. NUESTRO EQUIPO -->
+    <section id="equipo" class="py-28 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#d4af37] block mb-3.5">PROFESIONALES DESTACADOS</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4">
+          Nuestro Equipo de <span class="text-gold-gradient">Especialistas</span>
+        </h2>
+        <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+          Conoce a los profesionales de AURA listos para asesorarte y cuidar cada detalle de tu imagen.
+        </p>
+      </div>
+
+      <div id="team-grid-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+        <!-- Rendered dynamically by AuraApp.renderTeam -->
+      </div>
+    </section>
+
+
+    <!-- 6. SISTEMA DE RESERVAS INTERACTIVO (WIZARD 7 PASOS) -->
+    <section id="reservas" class="py-28 px-4 sm:px-8 lg:px-12 bg-gradient-to-b from-[#0b0b0f] via-[#12121a] to-[#0b0b0f] relative border-t border-white/5">
+      <div class="max-w-6xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#d4af37] block mb-3.5">RESERVA FÁCIL Y SEGURA</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4">
+            Agenda tu Cita en <span class="text-gold-gradient">AURA Apartadó</span>
+          </h2>
+          <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+            Selecciona tu servicio, profesional y horario preferido. Recibirás tu confirmación con opción a WhatsApp y calendario.
+          </p>
+        </div>
+
+        <!-- Wizard Step Indicators -->
+        <div class="grid grid-cols-4 gap-3 max-w-2xl mx-auto mb-14 text-center">
+          <div id="step-indicator-1" class="step-item active flex flex-col items-center">
+            <div class="step-circle mb-2">1</div>
+            <span class="text-[11px] font-bold text-gray-200 hidden sm:block">Servicio</span>
+          </div>
+          <div id="step-indicator-2" class="step-item flex flex-col items-center">
+            <div class="step-circle mb-2">2</div>
+            <span class="text-[11px] font-bold text-gray-200 hidden sm:block">Profesional</span>
+          </div>
+          <div id="step-indicator-3" class="step-item flex flex-col items-center">
+            <div class="step-circle mb-2">3</div>
+            <span class="text-[11px] font-bold text-gray-200 hidden sm:block">Fecha y Hora</span>
+          </div>
+          <div id="step-indicator-4" class="step-item flex flex-col items-center">
+            <div class="step-circle mb-2">4</div>
+            <span class="text-[11px] font-bold text-gray-200 hidden sm:block">Confirmar</span>
+          </div>
+        </div>
+
+        <!-- Booking Wizard Main Container -->
+        <div id="booking-wizard-container" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Interactive Steps Form Column (8 cols) -->
+          <div class="lg:col-span-8 glass-card p-7 sm:p-9 rounded-3xl border border-white/10 shadow-2xl">
+            
+            <!-- PASO 1: SELECCIONAR SERVICIO -->
+            <div id="wizard-step-1" class="block space-y-6">
+              <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                <h3 class="font-serif text-2xl font-bold text-white">1. Selecciona tu(s) Servicio(s)</h3>
+                <span class="text-xs text-[#d4af37] font-semibold">Precios en Pesos (COP)</span>
+              </div>
+
+              <!-- Quick category filter buttons in wizard -->
+              <div class="flex flex-wrap gap-2">
+                <button type="button" class="booking-cat-btn active bg-gold-gradient text-black py-1.5 px-3.5 rounded-lg text-xs font-bold" data-category="all">Todos</button>
+                <button type="button" class="booking-cat-btn bg-white/5 text-gray-300 hover:bg-white/10 py-1.5 px-3.5 rounded-lg text-xs font-semibold border border-white/10" data-category="hombre">Hombre</button>
+                <button type="button" class="booking-cat-btn bg-white/5 text-gray-300 hover:bg-white/10 py-1.5 px-3.5 rounded-lg text-xs font-semibold border border-white/10" data-category="mujer">Mujer</button>
+                <button type="button" class="booking-cat-btn bg-white/5 text-gray-300 hover:bg-white/10 py-1.5 px-3.5 rounded-lg text-xs font-semibold border border-white/10" data-category="color">Color</button>
+                <button type="button" class="booking-cat-btn bg-white/5 text-gray-300 hover:bg-white/10 py-1.5 px-3.5 rounded-lg text-xs font-semibold border border-white/10" data-category="tratamientos">Tratamientos</button>
+              </div>
+
+              <!-- Services select list -->
+              <div id="booking-services-list" class="space-y-3.5 max-h-[400px] overflow-y-auto pr-1.5">
+                <!-- Rendered dynamically by AuraBooking.renderStep1Services -->
+              </div>
+
+              <div class="pt-5 flex justify-end">
+                <button type="button" id="btn-step1-next" class="btn-gold py-3.5 px-8 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2 shadow-lg">
+                  <span>Continuar al Paso 2</span>
+                  <span>→</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- PASO 2: SELECCIONAR PROFESIONAL -->
+            <div id="wizard-step-2" class="hidden space-y-6">
+              <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                <h3 class="font-serif text-2xl font-bold text-white">2. Selecciona a tu Profesional</h3>
+                <span class="text-xs text-gray-400">¿Con quién deseas atenderte en Apartadó?</span>
+              </div>
+
+              <!-- Stylists select list -->
+              <div id="booking-stylists-list" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Rendered dynamically by AuraBooking.renderStep2Stylists -->
+              </div>
+
+              <div class="pt-5 flex justify-between items-center">
+                <button type="button" id="btn-step2-prev" class="btn-outline-gold py-3 px-6 rounded-xl text-xs font-bold uppercase tracking-wider">
+                  ← Volver
+                </button>
+                <button type="button" id="btn-step2-next" class="btn-gold py-3.5 px-8 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2 shadow-lg">
+                  <span>Elegir Horario</span>
+                  <span>→</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- PASO 3: SELECCIONAR FECHA Y HORA -->
+            <div id="wizard-step-3" class="hidden space-y-6">
+              <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                <h3 class="font-serif text-2xl font-bold text-white">3. Selecciona Fecha & Horario</h3>
+                <span class="text-xs text-[#d4af37] font-semibold">Abierto de Lunes a Domingo</span>
+              </div>
+
+              <!-- Date Picker horizontal bar -->
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-gray-300 font-bold mb-3">Próximos días de atención en Apartadó:</label>
+                <div id="booking-dates-slider" class="flex gap-2.5 overflow-x-auto pb-2 scrollbar-thin">
+                  <!-- Rendered dynamically by AuraBooking.renderStep3Dates -->
+                </div>
+              </div>
+
+              <!-- Time Slots Grid -->
+              <div class="pt-5 border-t border-white/10">
+                <label class="block text-xs uppercase tracking-wider text-gray-300 font-bold mb-3">Horas disponibles para el día seleccionado:</label>
+                <div id="booking-time-slots" class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
+                  <!-- Rendered dynamically by AuraBooking.renderStep3Dates -->
+                </div>
+              </div>
+
+              <div class="pt-5 flex justify-between items-center">
+                <button type="button" id="btn-step3-prev" class="btn-outline-gold py-3 px-6 rounded-xl text-xs font-bold uppercase tracking-wider">
+                  ← Volver
+                </button>
+                <button type="button" id="btn-step3-next" class="btn-gold py-3.5 px-8 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2 shadow-lg">
+                  <span>Introducir Mis Datos</span>
+                  <span>→</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- PASO 4: DATOS DEL CLIENTE -->
+            <div id="wizard-step-4" class="hidden space-y-6">
+              <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                <h3 class="font-serif text-2xl font-bold text-white">4. Tus Datos de Contacto</h3>
+                <span class="text-xs text-gray-400">Para confirmarte la cita en Apartadó</span>
+              </div>
+
+              <form id="booking-client-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="booking-name" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-1.5">Nombre Completo *</label>
+                    <input 
+                      type="text" 
+                      id="booking-name" 
+                      required 
+                      placeholder="Ej: Camilo Andrés Restrepo"
+                      class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]"
+                    />
+                  </div>
+                  <div>
+                    <label for="booking-phone" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-1.5">Teléfono / WhatsApp *</label>
+                    <input 
+                      type="tel" 
+                      id="booking-phone" 
+                      required 
+                      placeholder="Ej: 312 849 7201"
+                      class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="booking-email" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-1.5">Correo Electrónico *</label>
+                  <input 
+                    type="email" 
+                    id="booking-email" 
+                    required 
+                    placeholder="tucorreo@ejemplo.com"
+                    class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]"
+                  />
+                </div>
+
+                <div>
+                  <label for="booking-notes" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-1.5">Observaciones o preferencias opcionales</label>
+                  <textarea 
+                    id="booking-notes" 
+                    rows="3" 
+                    placeholder="¿Algún detalle o especificación sobre tu corte o tratamiento?"
+                    class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]"
+                  ></textarea>
+                </div>
+
+                <div class="flex items-center gap-2.5 pt-2">
+                  <input type="checkbox" id="booking-policy" required class="accent-[#d4af37] w-4 h-4 rounded" checked />
+                  <label for="booking-policy" class="text-xs text-gray-300 leading-normal">
+                    Confirmo mi asistencia y acepto la política de citas de AURA Salón & Estilo.
+                  </label>
+                </div>
+
+                <div class="pt-6 flex justify-between items-center border-t border-white/10">
+                  <button type="button" id="btn-step4-prev" class="btn-outline-gold py-3 px-6 rounded-xl text-xs font-bold uppercase tracking-wider">
+                    ← Volver
+                  </button>
+                  <button type="submit" class="btn-gold py-4 px-9 rounded-xl text-xs font-bold uppercase tracking-wider shadow-xl shadow-[#d4af37]/20 flex items-center gap-2">
+                    <span>Confirmar Reserva</span>
+                    <span>✓</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+
+          </div>
+
+          <!-- Live Summary Card Column (4 cols) -->
+          <div class="lg:col-span-4 glass-card p-7 sm:p-8 rounded-3xl border border-[#d4af37]/35 sticky top-28 shadow-2xl">
+            <div class="flex items-center justify-between pb-3.5 border-b border-[#d4af37]/20 mb-5">
+              <h4 class="font-serif text-xl font-bold text-white">Resumen de tu Cita</h4>
+              <span class="text-xs text-[#d4af37] font-mono font-bold">APARTADÓ</span>
+            </div>
+
+            <div id="booking-summary-details">
+              <!-- Rendered dynamically by AuraBooking.updateSummaryCard -->
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-white/10 space-y-2.5 text-xs text-gray-300">
+              <div class="flex items-center gap-2">
+                <span class="text-[#d4af37] font-bold">✓</span> Precios oficiales en pesos colombianos (COP).
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[#d4af37] font-bold">✓</span> Pagos en efectivo, Nequi, Daviplata o tarjeta.
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[#d4af37] font-bold">✓</span> Café de cortesía incluido en tu visita.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Confirmation Ticket Screen (Replaces wizard when finished) -->
+        <div id="booking-confirmation-screen" class="hidden">
+          <!-- Rendered dynamically by AuraBooking.showConfirmationScreen -->
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 7. TESTIMONIOS -->
+    <section class="py-28 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#d4af37] block mb-3.5">OPINIONES DE CLIENTES</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4">
+          Lo Que Dicen <span class="text-gold-gradient">Nuestros Clientes</span>
+        </h2>
+        <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+          Testimonios de quienes confían su imagen y cuidado capilar en AURA Salón & Estilo.
+        </p>
+      </div>
+
+      <div id="testimonials-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7">
+        <!-- Rendered dynamically by AuraApp.renderTestimonials -->
+      </div>
+    </section>
+
+
+    <!-- 8. SOBRE NOSOTROS -->
+    <section id="nosotros" class="py-28 px-4 sm:px-8 lg:px-12 bg-[#121218]/60 border-t border-white/5">
+      <div class="max-w-7xl mx-auto space-y-16">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#d4af37] block mb-3.5">NUESTRA IDENTIDAD</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-6">
+              AURA: La Belleza de <span class="text-gold-gradient">Expresar tu Mejor Versión</span>
+            </h2>
+            <p class="text-gray-200 text-base leading-relaxed mb-5">
+              “AURA nace de la idea de que cada persona tiene una esencia única. Nuestro trabajo no consiste solamente en cambiar un estilo, sino en ayudar a cada persona a expresar su mejor versión.”
+            </p>
+            <p class="text-gray-300 text-sm leading-relaxed mb-7">
+              Nos hemos consolidado en <strong>Apartadó, Antioquia</strong> como el espacio predilecto para quienes buscan profesionalismo, higiene impecable, productos de primer nivel y una atención cálida y personalizada.
+            </p>
+
+            <div class="grid grid-cols-2 gap-7 pt-5 border-t border-white/10">
+              <div>
+                <h4 class="font-serif text-lg font-bold text-white mb-1.5">Misión</h4>
+                <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">Brindar un servicio de belleza integral y barbería con los más altos estándares técnicos y éticos en Apartadó.</p>
+              </div>
+              <div>
+                <h4 class="font-serif text-lg font-bold text-white mb-1.5">Visión</h4>
+                <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">Ser el salón de referencia y vanguardia estilística líder en toda la región de Urabá y Antioquia.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-5">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=600&q=80" alt="Instalaciones AURA" class="rounded-3xl border border-white/10 w-full h-72 object-cover shadow-xl" />
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=80" alt="Barbería AURA" class="rounded-3xl border border-white/10 w-full h-72 object-cover mt-8 shadow-xl" />
+          </div>
+        </div>
+
+        <!-- Pillars -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <div class="glass-card p-8 rounded-3xl border border-white/10 shadow-xl">
+            <h4 class="font-serif text-xl font-bold text-[#f5e7b2] mb-3">✦ Excelencia & Calidad</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">Capacitación continua en técnicas de visagismo, coloración y degradados modernos.</p>
+          </div>
+          <div class="glass-card p-8 rounded-3xl border border-white/10 shadow-xl">
+            <h4 class="font-serif text-xl font-bold text-[#f5e7b2] mb-3">✦ Compromiso con el Cliente</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">Diagnóstico previo transparente para recomendarte el servicio que realmente favorece tu tipo de cabello.</p>
+          </div>
+          <div class="glass-card p-8 rounded-3xl border border-white/10 shadow-xl">
+            <h4 class="font-serif text-xl font-bold text-[#f5e7b2] mb-3">✦ Higiene & Bioseguridad</h4>
+            <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">Protocolos rigurosos de desinfección de herramientas y materiales desechables para tu total tranquilidad.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 9. CONTACTO, HORARIOS Y UBICACIÓN -->
+    <section id="contacto" class="py-28 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#d4af37] block mb-3.5">ENCUÉNTRANOS EN APARTADÓ</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4">
+          Contacto & <span class="text-gold-gradient">Ubicación</span>
+        </h2>
+        <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+          Estamos ubicados en el centro de Apartadó. Escríbenos o visítanos en nuestros horarios de atención.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-20">
+        
+        <!-- Contact Form Column (7 cols) -->
+        <div class="lg:col-span-7 glass-card p-8 sm:p-10 rounded-3xl border border-white/10 shadow-2xl">
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2 leading-snug">Envíanos un Mensaje</h3>
+          <p class="text-xs sm:text-sm text-gray-300 mb-8 leading-relaxed">¿Tienes alguna pregunta sobre un servicio o quieres cotizar un tratamiento especial?</p>
+
+          <form id="contact-form" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="contact-name" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Nombre Completo *</label>
+                <input type="text" id="contact-name" required placeholder="Ej: Valentina Zapata" class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]" />
+              </div>
+              <div>
+                <label for="contact-phone" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Teléfono / Celular</label>
+                <input type="tel" id="contact-phone" placeholder="Ej: 310 000 0000" class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]" />
+              </div>
+            </div>
+
+            <div>
+              <label for="contact-email" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Correo Electrónico *</label>
+              <input type="email" id="contact-email" required placeholder="tucorreo@ejemplo.com" class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]" />
+            </div>
+
+            <div>
+              <label for="contact-message" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Mensaje o Consulta *</label>
+              <textarea id="contact-message" required rows="4" placeholder="Escribe aquí tu consulta..." class="w-full bg-[#181822] border border-white/15 rounded-xl p-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]"></textarea>
+            </div>
+
+            <button type="submit" class="btn-gold w-full py-4 rounded-xl text-xs font-bold uppercase tracking-wider shadow-lg flex items-center justify-center gap-2">
+              <span>Enviar Mensaje</span>
+              <span>→</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info & Map Column (5 cols) -->
+        <div class="lg:col-span-5 space-y-7">
+          <div class="glass-card p-7 sm:p-8 rounded-3xl border border-white/10 space-y-6 shadow-xl">
+            <div class="flex items-center justify-between pb-4 border-b border-white/10">
+              <h4 class="font-serif text-xl font-bold text-white">Información del Negocio</h4>
+              <span class="text-xs text-[#d4af37] font-bold tracking-wider">AURA SALÓN</span>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-gold-gradient/10 border border-[#d4af37]/35 flex items-center justify-center text-xl shrink-0">📍</div>
+              <div>
+                <span class="text-xs text-gray-400 block font-bold uppercase tracking-wider">Dirección:</span>
+                <p class="text-sm sm:text-base text-white font-semibold mt-0.5">Carrera 101 #98-45, Barrio Centro</p>
+                <p class="text-xs text-gray-300 mt-0.5">Apartadó, Antioquia, Colombia</p>
+                <a href="https://maps.google.com/?q=Carrera+101+%2398-45,+Apartado,+Antioquia,+Colombia" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs text-[#d4af37] hover:underline font-bold mt-2.5">
+                  <span>📍 Cómo llegar con Google Maps</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-gold-gradient/10 border border-[#d4af37]/35 flex items-center justify-center text-xl shrink-0">📞</div>
+              <div>
+                <span class="text-xs text-gray-400 block font-bold uppercase tracking-wider">Teléfono & WhatsApp:</span>
+                <a href="tel:+573128497201" class="text-sm sm:text-base text-white hover:text-[#d4af37] font-semibold block mt-0.5">+57 312 849 7201</a>
+                <a href="https://wa.me/573128497201" target="_blank" rel="noopener" class="text-xs text-[#d4af37] hover:underline font-bold block mt-1">Escribir al WhatsApp Oficial</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-gold-gradient/10 border border-[#d4af37]/35 flex items-center justify-center text-xl shrink-0">⏰</div>
+              <div>
+                <span class="text-xs text-gray-400 block font-bold uppercase tracking-wider">Horarios de Atención:</span>
+                <p class="text-xs sm:text-sm text-gray-200 font-medium mt-1">Lunes a Viernes: 9:00 a. m. – 7:00 p. m.</p>
+                <p class="text-xs sm:text-sm text-gray-200 font-medium">Sábados: 8:00 a. m. – 6:00 p. m.</p>
+                <p class="text-xs sm:text-sm text-[#f5e7b2] font-bold">Domingos: 10:00 a. m. – 3:00 p. m.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Embed for Apartadó, Antioquia -->
+          <div class="rounded-3xl overflow-hidden border border-white/10 h-64 relative shadow-2xl">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15814.708819864273!2d-76.6394595286591!3d7.886071077717454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e500c5dfcaad341%3A0xc0ce400d4529ec96!2sApartad%C3%B3%2C%20Antioquia%2C%20Colombia!5e0!3m2!1ses!2sco!4v1710000000000!5m2!1ses!2sco" 
+              width="100%" 
+              height="100%" 
+              style="border:0; filter: invert(90%) hue-rotate(180deg) brightness(85%) contrast(120%);" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FAQ Accordion Section -->
+      <div class="max-w-4xl mx-auto pt-14 border-t border-white/10">
+        <div class="text-center mb-12">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4af37] block mb-2.5">DUDAS COMUNES</span>
+          <h3 class="font-serif text-2xl sm:text-4xl font-bold text-white">Preguntas Frecuentes</h3>
+        </div>
+
+        <div id="faq-accordion-container" class="space-y-4">
+          <!-- Rendered dynamically by AuraContact.renderFAQs -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 10. CALL TO ACTION -->
+    <section class="py-24 px-4 sm:px-8 lg:px-12 relative overflow-hidden bg-gradient-to-r from-[#181822] via-[#222234] to-[#181822] border-y border-[#d4af37]/35">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(212,175,55,0.18),transparent_70%)]"></div>
+      
+      <div class="relative z-10 max-w-4xl mx-auto text-center">
+        <span class="text-xs font-bold uppercase tracking-[0.3em] text-[#d4af37] block mb-4">¿LISTO PARA RENOVAR TU ESTILO?</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-6">
+          Agenda tu cita en Apartadó hoy mismo.
+        </h2>
+        <p class="text-gray-300 text-sm sm:text-base max-w-xl mx-auto mb-10 font-light leading-relaxed">
+          Permítenos diseñar la versión más sofisticada e impecable de ti con precios justos en pesos colombianos.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#reservas" class="btn-gold py-4 px-10 rounded-2xl text-xs sm:text-sm font-bold uppercase tracking-wider shadow-2xl">
+            Reservar Cita Ahora
+          </a>
+          <a href="https://wa.me/573128497201" target="_blank" rel="noopener" class="btn-outline-gold py-4 px-8 rounded-2xl text-xs sm:text-sm font-bold uppercase tracking-wider">
+            Escribir por WhatsApp (+57)
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-[#08080c] border-t border-white/10 pt-20 pb-14 px-4 sm:px-8 lg:px-12 text-gray-400 text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 pb-14 border-b border-white/5">
+      
+      <!-- Brand column -->
+      <div class="lg:col-span-2 space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gold-gradient flex items-center justify-center text-black font-extrabold text-base">✦</div>
+          <div>
+            <span class="font-serif text-2xl font-black text-white tracking-wider block">AURA</span>
+            <span class="text-[9px] tracking-widest uppercase text-[#d4af37] font-bold">Salón & Estilo • Apartadó</span>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-300 max-w-sm leading-relaxed">
+          Peluquería profesional y barbería de alto nivel en Apartadó, Antioquia. Pasión por la belleza, precisión en cada corte y cuidado capilar garantizado.
+        </p>
+        <p class="text-xs sm:text-sm text-gray-300 font-medium">
+          📍 Carrera 101 #98-45, Barrio Centro, Apartadó, Antioquia.
+        </p>
+        <div class="pt-2 flex items-center gap-3.5">
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:border-[#d4af37]/50 transition-colors" title="Instagram">📸</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:border-[#d4af37]/50 transition-colors" title="Facebook">📘</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:border-[#d4af37]/50 transition-colors" title="TikTok">🎵</a>
+        </div>
+      </div>
+
+      <!-- Links Column -->
+      <div>
+        <h4 class="font-serif text-base font-bold text-white mb-5">Navegación</h4>
+        <ul class="space-y-3 text-xs sm:text-sm text-gray-300">
+          <li><a href="#inicio" class="hover:text-[#d4af37] transition-colors">Inicio</a></li>
+          <li><a href="#servicios" class="hover:text-[#d4af37] transition-colors">Servicios & Tarifas</a></li>
+          <li><a href="#galeria" class="hover:text-[#d4af37] transition-colors">Galería</a></li>
+          <li><a href="#antes-despues" class="hover:text-[#d4af37] transition-colors">Antes y Después</a></li>
+          <li><a href="#equipo" class="hover:text-[#d4af37] transition-colors">Nuestro Equipo</a></li>
+          <li><a href="#nosotros" class="hover:text-[#d4af37] transition-colors">Sobre Nosotros</a></li>
+          <li><a href="#reservas" class="hover:text-[#d4af37] transition-colors">Reservas Online</a></li>
+        </ul>
+      </div>
+
+      <!-- Services Quick Links in COP -->
+      <div>
+        <h4 class="font-serif text-base font-bold text-white mb-5">Servicios Populares</h4>
+        <ul class="space-y-3 text-xs sm:text-sm text-gray-300">
+          <li><a href="#servicios" class="hover:text-[#d4af37] transition-colors">Fade ($25.000 COP)</a></li>
+          <li><a href="#servicios" class="hover:text-[#d4af37] transition-colors">Corte + Barba ($35.000 COP)</a></li>
+          <li><a href="#servicios" class="hover:text-[#d4af37] transition-colors">Balayage (Desde $250.000 COP)</a></li>
+          <li><a href="#servicios" class="hover:text-[#d4af37] transition-colors">Keratina (Desde $180.000 COP)</a></li>
+          <li><a href="#servicios" class="hover:text-[#d4af37] transition-colors">Corte Dama (Desde $35.000 COP)</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter Column -->
+      <div>
+        <h4 class="font-serif text-base font-bold text-white mb-5">Club VIP AURA</h4>
+        <p class="text-xs sm:text-sm text-gray-300 mb-4 leading-relaxed">Recibe promociones mensuales para clientes en Apartadó.</p>
+        <form id="newsletter-form" class="space-y-2.5">
+          <input 
+            type="email" 
+            placeholder="tucorreo@ejemplo.com" 
+            required 
+            class="w-full bg-[#181822] border border-white/15 rounded-xl p-3 text-xs sm:text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#d4af37]"
+          />
+          <button type="submit" class="btn-gold w-full py-3 rounded-xl text-xs font-bold uppercase tracking-wider">
+            Suscribirme
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+      <p>© 2026 AURA Salón & Estilo — Apartadó, Antioquia, Colombia. Todos los derechos reservados.</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="hover:text-gray-300">Aviso Legal</a>
+        <span>•</span>
+        <a href="#" class="hover:text-gray-300">Privacidad</a>
+        <span>•</span>
+        <a href="#contacto" class="hover:text-gray-300">Apartadó, Colombia</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- LIGHTBOX MODAL (FOR GALLERY EXPAND) -->
+  <div id="gallery-lightbox-modal" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-xl hidden items-center justify-center p-4 sm:p-8">
+    <button id="lightbox-close-btn" class="absolute top-6 right-6 z-10 w-12 h-12 rounded-full bg-white/10 border border-white/20 text-white hover:bg-white/20 text-xl font-bold flex items-center justify-center">
+      ✕
+    </button>
+    
+    <div class="max-w-4xl w-full bg-[#121218] border border-[#d4af37]/35 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+      <div class="md:w-3/5 bg-black flex items-center justify-center overflow-hidden">
+        <img id="lightbox-img" src="" alt="Trabajo ampliado" class="w-full h-full max-h-[70vh] object-cover" />
+      </div>
+      <div class="md:w-2/5 p-8 sm:p-10 flex flex-col justify-between">
+        <div>
+          <span id="lightbox-category" class="text-xs font-bold uppercase tracking-widest text-[#d4af37] block mb-2.5"></span>
+          <h3 id="lightbox-title" class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2.5 leading-snug"></h3>
+          <p id="lightbox-stylist" class="text-xs sm:text-sm font-semibold text-[#f5e7b2] mb-4"></p>
+          <p id="lightbox-desc" class="text-xs sm:text-sm text-gray-300 leading-relaxed"></p>
+        </div>
+
+        <div class="pt-6 border-t border-white/10 space-y-3">
+          <a href="#reservas" onclick="AuraGallery.closeLightbox()" class="btn-gold w-full py-3.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider block">
+            Reservar este servicio
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL: MIS RESERVAS -->
+  <div id="my-bookings-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="max-w-xl w-full bg-[#121218] border border-[#d4af37]/45 rounded-3xl p-7 sm:p-9 shadow-2xl relative max-h-[85vh] flex flex-col">
+      <div class="flex items-center justify-between pb-4 border-b border-white/10">
+        <div>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Mis Citas</h3>
+          <p class="text-xs text-gray-400 mt-0.5">Historial y citas activas en AURA Apartadó</p>
+        </div>
+        <button id="my-bookings-close-btn" class="p-2.5 rounded-xl text-gray-400 hover:text-white bg-white/5">✕</button>
+      </div>
+
+      <div id="my-bookings-list-container" class="my-6 space-y-4 overflow-y-auto pr-1 flex-1">
+        <!-- Rendered dynamically by AuraMyBookings.openModal -->
+      </div>
+
+      <div class="pt-4 border-t border-white/10 flex justify-end">
+        <button onclick="AuraMyBookings.closeModal()" class="btn-outline-gold py-2.5 px-6 rounded-xl text-xs font-bold">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- FLOATING WHATSAPP BUTTON & CHAT POPUP (+57 COLOMBIA) -->
+  <div class="fixed bottom-7 right-7 z-40">
+    <!-- Chat popup widget -->
+    <div id="wa-chat-popup" class="hidden mb-4 w-72 sm:w-80 glass-card rounded-2xl border border-[#d4af37]/35 shadow-2xl overflow-hidden animate-float">
+      <div class="bg-[#121218] p-4.5 border-b border-white/10 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></div>
+          <span class="text-xs font-bold text-white">Atención AURA Apartadó</span>
+        </div>
+        <button id="wa-popup-close" class="text-gray-400 hover:text-white text-xs">✕</button>
+      </div>
+      <div class="p-5 space-y-3.5 bg-[#0b0b0f]/95 text-xs">
+        <div class="bg-[#1c1c28] p-3.5 rounded-2xl rounded-tl-none border border-white/10 text-gray-200 leading-relaxed">
+          ¡Hola! 👋 Bienvenido a AURA Salón & Estilo en Apartadó. ¿Deseas consultar sobre algún corte, balayage o agendar una cita especial? Escríbenos directamente por WhatsApp.
+        </div>
+        <a 
+          href="https://wa.me/573128497201?text=Hola%20AURA%20Sal%C3%B3n%20%26%20Estilo%20en%20Apartad%C3%B3,%20quisiera%20consultar%20sobre%20sus%20servicios" 
+          target="_blank" 
+          rel="noopener"
+          class="btn-gold w-full py-3 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-lg"
+        >
+          <span>Abrir chat de WhatsApp (+57)</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Trigger Button -->
+    <button 
+      id="wa-floating-trigger" 
+      type="button" 
+      class="w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center text-2xl shadow-2xl shadow-emerald-500/45 transition-transform hover:scale-110 focus:outline-none"
+      aria-label="Abrir WhatsApp"
+      title="Contactar por WhatsApp"
+    >
+      💬
+    </button>
+  </div>
+
+
+  <!-- TOAST NOTIFICATIONS CONTAINER -->
+  <div id="toast-container" class="toast-container"></div>
+
+
+  <!-- SCRIPTS -->
+  <script src="js/data.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/my-bookings.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
